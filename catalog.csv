@@ -1,0 +1,7 @@
+sku,name,category,material,size_inches,pressure_rating,industry,description
+SKU-101,Food Grade Stainless Valve,valve,stainless steel,2,medium,food processing,2 inch stainless steel valve suitable for food processing
+SKU-102,High Pressure SS Valve,valve,stainless steel,2,high,general industrial,2 inch high pressure stainless steel valve
+SKU-103,Apollo Compatible Valve,valve,stainless steel,2,high,food processing,2 inch valve compatible with Apollo style requirements
+SKU-104,Brass Utility Valve,valve,brass,2,low,general industrial,2 inch brass utility valve for standard use
+SKU-105,Stainless Pump Coupling,coupling,stainless steel,2,high,general industrial,2 inch stainless coupling for pump systems
+SKU-106,Compact Food Safe Valve,valve,stainless steel,1.5,medium,food processing,compact stainless valve for hygienic systems
